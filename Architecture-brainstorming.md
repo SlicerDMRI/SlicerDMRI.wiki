@@ -11,5 +11,4 @@ Consolidate enumeration of tensor math and display scalar invariants. Perhaps we
 
 * Additional data types need I/O factories as tractography does.
 
-
-
+* Consider creating plugins for Subject hierarchy for DWI, DTI, tractography
