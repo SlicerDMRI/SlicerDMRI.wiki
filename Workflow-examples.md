@@ -1,4 +1,4 @@
-# From Ron: peritumoral tractography seeding example
+### From Ron: peritumoral tractography seeding example
 1. DICOM
 2. extract b0 and use it for tumor segmentation
 3. mask module
