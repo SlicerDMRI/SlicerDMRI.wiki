@@ -6,4 +6,5 @@
 * to see the site locally:
 ``bundle exec jekyll serve --watch --port 4444``
 * site structure information here: http://jekyllrb.com/docs/pages/
+* Markdown basics https://daringfireball.net/projects/markdown/basics
 
