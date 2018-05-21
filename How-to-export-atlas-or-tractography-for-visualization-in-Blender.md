@@ -5,7 +5,7 @@ Required tools:
 
 ---
 
-1) Load models in to Slicer, then export desired models using TractographyExportPLY
+1) Load tractography FiberBundle models in to Slicer, then export desired models using TractographyExportPLY
 
     `Modules` menu -> `Diffusion` -> `Import and Export` -> `Export tractography to PLY (mesh)`
 
