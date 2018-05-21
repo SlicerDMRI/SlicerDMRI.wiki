@@ -28,4 +28,4 @@ Required tools:
 3) Import to Blender
 
     - `File` menu -> `Import` -> `Stanford (.ply)`
-    - to view the colors, change to Vertex Paint mode ([link to Blender manual with screenshots]((https://docs.blender.org/manual/en/dev/sculpt_paint/painting/vertex_paint/introduction.html)))
+    - to view the colors, change to Vertex Paint mode ([link to Blender manual with screenshots](https://docs.blender.org/manual/en/dev/sculpt_paint/painting/vertex_paint/introduction.html))
