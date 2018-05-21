@@ -17,7 +17,7 @@ Required tools:
     
     b) Flatten layers
     - `Filters` menu -> `Mesh Layer` -> `Flatten Visible Layers`
-      - un-select `Merge Duplicate Vertices`
+    - In the merge menu, un-select `Merge Duplicate Vertices`, then click `Apply`.
     - this will produce another mesh entry in the project called "Merged Mesh"
     
     c) Export
